@@ -1,0 +1,1 @@
+The Notification Service is a centralized platform designed to efficiently manage and deliver various types of notifications to users. It provides a flexible and scalable solution for sending emails, push notifications, SMS messages, and other forms of communication.
